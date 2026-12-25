@@ -1,0 +1,77 @@
+:root {
+  font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  color: #1b2b22;
+}
+body {
+  margin: 0;
+  width: 320px;
+  background: #f6f9f7;
+}
+header {
+  background: linear-gradient(135deg, #1e5a46, #2d7d5f);
+  color: #fff;
+  padding: 14px 16px;
+}
+header h1 {
+  font-size: 16px;
+  margin: 0 0 4px;
+}
+header .sub {
+  font-size: 11px;
+  margin: 0;
+  opacity: 0.9;
+}
+main {
+  padding: 12px 16px;
+}
+section {
+  margin-bottom: 14px;
+}
+h2 {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #2d7d5f;
+  margin: 0 0 6px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+td {
+  padding: 4px 0;
+  border-bottom: 1px solid #e3ebe6;
+}
+td:last-child {
+  text-align: right;
+  font-weight: 600;
+  color: #1e5a46;
+}
+.note {
+  font-size: 11px;
+  color: #5a6b60;
+  margin-top: 6px;
+  line-height: 1.4;
+}
+footer {
+  padding: 12px 16px 16px;
+  border-top: 1px solid #e3ebe6;
+}
+#bookLink {
+  display: block;
+  text-align: center;
+  background: #fcb04a;
+  color: #30210a;
+  font-weight: 700;
+  font-size: 12.5px;
+  padding: 9px 10px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+.credit {
+  font-size: 10px;
+  color: #93a39a;
+  text-align: center;
+  margin: 8px 0 0;
+}
